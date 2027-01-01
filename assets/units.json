@@ -440,7 +440,7 @@
 {"name":"magnum", "equiv":"1.5 liter", "type":"volume", "comment":"alcohol"},
 {"name":"keg", "equiv":"15.5 gallon", "type":"volume", "comment":"beer"},
 {"name":"hogshead wine", "equiv":"63 gal", "type":"volume"},
-{"name":"hogshead beer", "equiv":"54 gal", "type":"volume"},
+{"name":"hogshead beer", "equiv":"54 imp gal", "type":"volume"},
 {"name":"bushel", "equiv":"2150.42 in^3", "type":"volume"},
 {"name":"peck", "equiv":"1/4.0 bushel", "type":"volume"},
 {"name":"cord", "equiv":"128 ft^3", "type":"volume"},
